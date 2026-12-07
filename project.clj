@@ -1,4 +1,4 @@
-(defproject io.factorhouse/cronut "1.2.3"
+(defproject io.factorhouse/cronut "1.2.4"
 
   :description "A Clojure companion to Quartz with Jakarta compatibility"
 

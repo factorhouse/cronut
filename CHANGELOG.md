@@ -1,9 +1,10 @@
 # Change Log
 All notable changes to this project will be documented in this file. This change log follows the conventions of [keepachangelog.com](http://keepachangelog.com/).
 
-## [Unreleased]
+## [1.2.4] - 2026-12-07
 
-- Add :calendar-interval trigger (#3)
+- Add :calendar-interval trigger (#3) by @f-mofujiwara
+- Update Clojure and minor dependencies
 
 ## [1.2.3] - 2026-03-31
 
