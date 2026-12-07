@@ -65,7 +65,7 @@ Once created, you can:
 
 * `cronut/start`: start the scheduler
 * `cronut/start-delayed`: start the scheduler with a delay
-* `cronut/standy`: temporarily halt the firing of triggers by the scheduler
+* `cronut/standby`: temporarily halt the firing of triggers by the scheduler
 * `cronut/shutdown`: stop the scheduler
 * `cronut/pause-all`: pause all triggers
 * `cronut/resume-all`: resume all triggers
